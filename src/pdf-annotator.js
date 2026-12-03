@@ -1,5 +1,5 @@
 /*
- * PDF Annotation region plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * PDF Annotation region plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.pdfAnnotator.init( regionId ) is called by the render procedure. It reads the settings, the document
  * and the saved annotations from #<regionId>_annotations and builds the annotator in #<regionId>_annotator.

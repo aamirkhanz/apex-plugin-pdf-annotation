@@ -1,4 +1,4 @@
--- PDF Annotation region plug-in (TechRevX, www.techrevx.com)
+-- PDF Annotation region plug-in (Aamir Sohail)
 -- render: writes the annotator container and a JSON block with the settings, the first document row
 --         (id, name, url, has content) and its saved annotations, then calls techrevx.pdfAnnotator.init.
 -- ajax:   x01 = FILE  streams the PDF of the document (x02 = id)
